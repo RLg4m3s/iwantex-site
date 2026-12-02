@@ -1,0 +1,8 @@
+# ============================================
+#  Konfiguracja strony Iwantex
+#  Zmień wartość po znaku "=" i zapisz plik.
+#  Strona odczytuje ten plik przy każdym ładowaniu.
+# ============================================
+
+# Adres profilu na Facebooku (ikona w prawym górnym pasku)
+facebook_url=https://www.facebook.com/iwantex
